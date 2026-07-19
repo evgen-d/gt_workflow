@@ -1,0 +1,19 @@
+{
+  "onedrive": {
+    "one_drive_gt_order_table_filepath": "C:\\Users\\evgen\\OneDrive - GT GROUP TRADE CO., LIMITED\\common\\Orders and Shipments\\GTG ORDERS.xlsx",
+    "one_drive_order_folder": "C:\\Users\\evgen\\OneDrive - GT GROUP TRADE CO., LIMITED\\common\\Orders and Shipments\\CLIENTS\\S&V CARGO docs"
+  },
+  "local": {
+    "local_gt_order_table_folder": "C:\\Users\\evgen\\Desktop\\gt_workflow\\data\\local_gt_order_table",
+    "local_gt_order_table_filename": "gt_orders_local.xlsx"
+  },
+  "pdf": {
+    "passwords": ["XIwB172pM"]
+  },
+  "supplier_special_folders": {
+    "ESTAR (JINGDU)": "ESTAR\\JINGDU",
+    "ESTAR (JIANSU)": "ESTAR\\JIANSU (Puller)",
+    "ESTAR (ZHENXING)": "ESTAR\\ZHENXING (Vice)",
+    "LEMING": "LEMIN"
+  }
+}

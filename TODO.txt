@@ -1,0 +1,5 @@
+# [doc_printer]
+# DONE add option to print additional document pack for insurance
+# TODO add contracts between companies
+# [readme.md]
+# TODO add terminology - base name, document name, suffix, multiorder document, etc.
